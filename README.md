@@ -21,3 +21,5 @@ I am a passionate IT student at Xavier University, exploring web development, de
 - 🌟 Completed Web Portfolio Deployment 2026
 - 🔭 Built a full personal portfolio with embedded project links and hosted online
 - 💻 Gained practical experience with Git, GitHub, and Netlify
+
+FUN FACT: I love sour food
